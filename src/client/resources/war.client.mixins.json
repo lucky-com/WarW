@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.war.mixin.client",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ExampleClientMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
